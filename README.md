@@ -35,18 +35,11 @@ Screenshots will be added after the interface is captured from a running browser
 
 ## Technology
 
-HTML, CSS, TypeScript, Vite and browser LocalStorage. There is no account, backend or required runtime service. The optional typeface is loaded from Google Fonts; system fonts are used as fallback.
+HTML, CSS, plain JavaScript and browser LocalStorage. There are no packages, build tools, external fonts, account, backend or required internet connection.
 
 ## Run locally
 
-Install a current Node.js release, then from the project folder:
-
-```sh
-npm install
-npm run dev
-```
-
-Open the local address printed by Vite. To create a static production build, run `npm run build`; the output is written to `dist/` and can be served by any static file host.
+Download or unzip the project, then open `index.html` in a current browser. You do not need to install anything or use a terminal. The page and its local lesson files work offline.
 
 ## Progress and reports
 
@@ -62,4 +55,4 @@ This project is available under the MIT License; see [LICENSE](LICENSE). Lesson 
 
 ## Credits
 
-Built with browser standards and the open-source TypeScript and Vite projects. Luau and Roblox are referenced for educational context; this project is not affiliated with Roblox Corporation.
+Built with browser standards. Luau and Roblox are referenced for educational context; this project is not affiliated with Roblox Corporation.
