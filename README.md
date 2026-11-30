@@ -13,7 +13,7 @@ Beginners who want to understand core Luau ideas before moving on to Roblox Stud
 - A read-only reference library with search and lesson filters, available from the header.
 - Course navigation, lesson completion and progress saved in browser LocalStorage.
 - A progress report with answer review, reflection fields and browser print-to-PDF.
-- Read-aloud for lesson text and adjustable text size, letter spacing and background tint.
+- A saved light/dark theme switch, plus read-aloud, adjustable text size, letter spacing and background tints.
 - Responsive layouts and keyboard focus indicators.
 
 Lessons 3–8 are shown in the course map as future curriculum and are not yet available. The report currently covers the knowledge checks that exist in lessons 1–2. This starter release does not claim course mastery or provide a final-course assessment.
@@ -44,6 +44,8 @@ Download or unzip the project, then open `index.html` in a current browser. You 
 ## Progress and reports
 
 Answers, completed lesson IDs, check results, hints, accessibility preferences and report reflections are stored in this browser's LocalStorage. Clearing browser site data removes them. Use **Display → Reset saved progress** to clear course data from inside the app. The report's **Print / Save PDF** button opens the browser print dialog; choose **Save as PDF**. No PDF library or server is required.
+
+Use the **Dark mode** button in the top bar to switch themes. The setting is saved in the same browser and restored when the page is reopened.
 
 ## Contributing
 

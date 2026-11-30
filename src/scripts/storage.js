@@ -1,6 +1,6 @@
 "use strict";
 const KEY = "luau-learning-progress-v1";
-function freshState() { return { currentLesson: 1, completed: [], answers: {}, results: {}, hints: [], startedAt: new Date().toISOString(), learnerName: "", preferences: { textSize: 100, spacing: 0, tint: "default" }, reflection: { learned: "", unsure: "", confidence: "" } }; }
+function freshState() { return { currentLesson: 1, completed: [], answers: {}, results: {}, hints: [], startedAt: new Date().toISOString(), learnerName: "", preferences: { textSize: 100, spacing: 0, tint: "default", theme: "light" }, reflection: { learned: "", unsure: "", confidence: "" } }; }
 function loadState() {
     try {
         const raw = localStorage.getItem(KEY);
