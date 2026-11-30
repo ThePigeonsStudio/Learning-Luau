@@ -1,0 +1,3 @@
+export type Activity = { id: string; kind: "choice" | "text" | "code"; prompt: string; code?: string; options?: string[]; answer: string; acceptable?: string[]; hint: string; explanation: string; noteTopic: string };
+export type Lesson = { id: number; title: string; subtitle: string; objectives: string[]; explanation: string[]; example: string; activities: Activity[]; check: Activity[] };
+export type SavedState = { currentLesson: number; completed: number[]; answers: Record<string, string>; results: Record<string, boolean>; hints: string[]; startedAt: string; completedAt?: string; learnerName: string; preferences: { textSize: number; spacing: number; tint: string }; reflection: { learned: string; unsure: string; confidence: string } };
